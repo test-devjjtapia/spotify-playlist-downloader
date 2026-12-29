@@ -7,78 +7,78 @@
 <p align="center">
   <a href="https://f-droid.org/en/packages/dev.sumanth.spd/"><img src="https://img.shields.io/f-droid/v/dev.sumanth.spd?style=for-the-badge&logo=f-droid&logoColor=white" alt="F-Droid"></a>
   <a href="https://github.com/supersu-man/spotify-playlist-downloader/releases"><img src="https://img.shields.io/github/v/release/supersu-man/spotify-playlist-downloader?style=for-the-badge&color=1DB954" alt="Release"></a>
-  <img src="https://img.shields.io/github/license/supersu-man/spotify-playlist-downloader?style=for-the-badge" alt="License">
-  <img src="https://img.shields.io/github/stars/supersu-man/spotify-playlist-downloader?style=for-the-badge" alt="Stars">
+  <img src="https://img.shields.io/github/license/supersu-man/spotify-playlist-downloader?style=for-the-badge" alt="Licencia">
+  <img src="https://img.shields.io/github/stars/supersu-man/spotify-playlist-downloader?style=for-the-badge" alt="Estrellas">
 </p>
 
 <p align="center">
-  <strong>An intuitive, feature-rich Android application that downloads Spotify playlists directly to your device storage.</strong><br>
-  Scrape track metadata from Spotify, source high-quality audio streams from YouTube Music, and save fully-tagged audio files with high-res cover art.
+  <strong>Una aplicación Android intuitiva y completa que descarga playlists de Spotify directamente al almacenamiento de tu dispositivo.</strong><br>
+  Obtiene los metadatos de las canciones de Spotify mediante scraping, busca streams de audio de alta calidad en YouTube Music y guarda archivos de audio con etiquetas y portadas de alta resolución.
 </p>
 
 ---
 
-## ✨ Features
+## ✨ Características
 
-- 🎵 **Direct Spotify Scraping**: Scrapes playlist metadata directly without requiring Spotify API keys or user account login.
-- 📲 **Seamless Spotify Integration**: Supports receiving Spotify playlist links shared directly from the Spotify app via Android's share menu.
-- 🎧 **YouTube Music Audio Sourcing**: Uses [NewPipe Extractor](https://github.com/TeamNewPipe/NewPipeExtractor) to match tracks with the highest quality YouTube Music streams.
-- 🏷️ **Embedded Metadata & High-Res Cover Art**: Automatically embeds Title, Artist, Album metadata, and high-resolution cover art into every audio file.
-- ⚡ **FFmpeg Tagging & Optional MP3 Conversion**: Powered by FFmpeg Kit for fast audio remuxing, metadata tagging, and optional conversion from M4A to MP3.
-- 📂 **Storage Access Framework (SAF)**: Select any custom directory on your device storage to save your downloaded tracks.
-- 🔄 **Queue Management & Selective Retry**: View real-time download progress for each track, cancel active downloads/scraping, and easily retry failed downloads.
-- 🔔 **Background Download Service**: Downloads run reliably in a foreground service with live progress updates in the notification bar.
-- 🚀 **In-App Auto-Updates**: Integrated update checker automatically notifies you when a new version is available on GitHub.
-- 🎨 **Modern Material 3 Design**: Built with Jetpack Compose featuring smooth animations, light/dark themes, and clean navigation.
-
----
-
-## 🚀 How It Works
-
-1. **Share or Paste Link**: Paste a public Spotify playlist URL or share it directly from the Spotify app.
-2. **Scrape Metadata**: The app fetches playlist details, track listings, and album art directly.
-3. **Stream Match**: Automatically finds the best matching audio stream on YouTube Music.
-4. **Tag & Convert**: Uses FFmpeg to tag the audio file with full metadata and optional MP3 conversion.
-5. **Save Locally**: Saves the processed files directly to your chosen folder.
+- 🎵 **Scraping directo de Spotify**: Obtiene los metadatos de las playlists directamente, sin necesidad de claves de API de Spotify ni de iniciar sesión.
+- 📲 **Integración con Spotify**: Recibe enlaces de playlists compartidos directamente desde la aplicación de Spotify mediante el menú para compartir de Android.
+- 🎧 **Audio de YouTube Music**: Usa [NewPipe Extractor](https://github.com/TeamNewPipe/NewPipeExtractor) para encontrar los streams de YouTube Music de mayor calidad que coincidan con cada canción.
+- 🏷️ **Metadatos y portadas de alta resolución integrados**: Incorpora automáticamente el título, artista, álbum y la portada de alta resolución en cada archivo de audio.
+- ⚡ **Etiquetado con FFmpeg y conversión opcional a MP3**: Utiliza FFmpeg Kit para realizar remuxing de audio, etiquetar metadatos y convertir opcionalmente de M4A a MP3.
+- 📂 **Storage Access Framework (SAF)**: Selecciona una carpeta personalizada en el almacenamiento de tu dispositivo para guardar las canciones descargadas.
+- 🔄 **Gestión de cola y reintentos selectivos**: Consulta el progreso de descarga de cada canción en tiempo real, cancela descargas o procesos de scraping activos y reintenta fácilmente las descargas fallidas.
+- 🔔 **Servicio de descarga en segundo plano**: Las descargas se ejecutan mediante un foreground service con actualizaciones de progreso en la barra de notificaciones.
+- 🚀 **Actualizaciones automáticas en la aplicación**: El verificador integrado te notifica automáticamente cuando hay una nueva versión disponible en GitHub.
+- 🎨 **Diseño moderno con Material 3**: Desarrollado con Jetpack Compose, con animaciones fluidas, temas claro y oscuro, y navegación sencilla.
 
 ---
 
-## 📥 Installation
+## 🚀 Cómo funciona
+
+1. **Comparte o pega el enlace**: Pega la URL de una playlist pública de Spotify o compártela directamente desde la aplicación de Spotify.
+2. **Obtiene los metadatos**: La aplicación obtiene directamente los detalles de la playlist, la lista de canciones y las portadas de los álbumes.
+3. **Busca el stream**: Encuentra automáticamente el stream de audio que mejor coincide en YouTube Music.
+4. **Etiqueta y convierte**: Usa FFmpeg para agregar metadatos al archivo de audio y convertirlo opcionalmente a MP3.
+5. **Guarda localmente**: Guarda los archivos procesados directamente en la carpeta que elegiste.
+
+---
+
+## 📥 Instalación
 
 [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-    alt="Get it on F-Droid"
+    alt="Consíguelo en F-Droid"
     height="80">](https://f-droid.org/en/packages/dev.sumanth.spd/)
 
 ### F-Droid
-Download and install the app directly from [**F-Droid**](https://f-droid.org/en/packages/dev.sumanth.spd/).
+Descarga e instala la aplicación directamente desde [**F-Droid**](https://f-droid.org/en/packages/dev.sumanth.spd/).
 
 ### GitHub Releases
-1. Go to the [**Releases**](https://github.com/supersu-man/spotify-playlist-downloader/releases) page.
-2. Download the latest `.apk` release file.
-3. Install the APK on your Android device (ensure "Install from Unknown Sources" is enabled in your device settings).
-4. Open the app, set your preferred download location in **Preferences**, and start downloading!
+1. Ve a la página de [**Releases**](https://github.com/supersu-man/spotify-playlist-downloader/releases).
+2. Descarga el archivo `.apk` de la versión más reciente.
+3. Instala el APK en tu dispositivo Android (asegúrate de habilitar la instalación de fuentes desconocidas en la configuración del dispositivo).
+4. Abre la aplicación, elige la ubicación de descarga en **Preferences** (Preferencias) y ¡comienza a descargar!
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tecnologías
 
-| Component | Technology / Library |
+| Componente | Tecnología / biblioteca |
 | :--- | :--- |
-| **UI Framework** | [Jetpack Compose](https://developer.android.com/jetpack/compose) (Material 3) |
-| **Language** | Kotlin |
-| **Audio Sourcing** | [NewPipe Extractor](https://github.com/TeamNewPipe/NewPipeExtractor) |
-| **Media Processing** | [FFmpeg Kit](https://github.com/ffmpegkit-maintained/ffmpeg) |
-| **HTTP Client** | [OkHttp](https://github.com/square/okhttp) |
-| **Updater** | [apkupdater-library](https://github.com/supersu-man/apkupdater-library) |
+| **Framework de UI** | [Jetpack Compose](https://developer.android.com/jetpack/compose) (Material 3) |
+| **Lenguaje** | Kotlin |
+| **Obtención de audio** | [NewPipe Extractor](https://github.com/TeamNewPipe/NewPipeExtractor) |
+| **Procesamiento multimedia** | [FFmpeg Kit](https://github.com/ffmpegkit-maintained/ffmpeg) |
+| **Cliente HTTP** | [OkHttp](https://github.com/square/okhttp) |
+| **Actualizador** | [apkupdater-library](https://github.com/supersu-man/apkupdater-library) |
 
 ---
 
-## 🤝 Contributing
+## 🤝 Contribuciones
 
-If you have ideas for new features, improvements, or run into any bugs, please **[create an issue](https://github.com/supersu-man/spotify-playlist-downloader/issues)** on GitHub to suggest more features or report problems.
+Si tienes ideas para nuevas funciones o mejoras, o encuentras algún error, **[crea un issue](https://github.com/supersu-man/spotify-playlist-downloader/issues)** en GitHub para sugerir funciones o reportar problemas.
 
 ---
 
-## 📜 License
+## 📜 Licencia
 
-This project is distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
+Este proyecto se distribuye bajo la **licencia MIT**. Consulta [LICENSE](LICENSE) para más detalles.
